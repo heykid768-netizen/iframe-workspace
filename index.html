@@ -1,0 +1,30 @@
+# Create and enter directory
+mkdir my-workspace
+cd my-workspace
+
+# Initialize git
+git init
+
+# Create your HTML file
+echo '<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+    iframe { width: 100vw; height: 100vh; border: none; }
+  </style>
+</head>
+<body>
+  <iframe src="https://playpager.com"></iframe>
+</body>
+</html>' > index.html
+
+# Add and commit
+git add index.html
+git commit -m "Initial commit: Add workspace iframe"
+
+# Add remote (replace with your repo URL)
+git remote add origin https://github.com/heykid768-netizen/workspace-link.git
+git branch -M main
+git push -u origin main
